@@ -10,8 +10,8 @@ Welcome to the TestMilestoneFeature wiki!
 - [ ] incomplete
 - [x] completed
 
-* Task 1
-* Task 2
+- Task 1
+- Task 2
 1. Task 3
 2. Task 4
 
