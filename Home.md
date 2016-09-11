@@ -1,6 +1,6 @@
 Welcome to the TestMilestoneFeature wiki!
 
-![My Head](https://assets-cdn.github.com/images/modules/open_graph/github-mark.png)
+![octocat](http://pritishc.com/images/social/github.png)
 
 ## **TODO** List
 
