@@ -2,7 +2,7 @@ Welcome to the TestMilestoneFeature wiki!
 
 ![octocat](http://pritishc.com/images/social/github.png)
 
-## **TODO** List
+## **TODO** *List*
 
 - [ ] a task list item
 - [ ] list syntax required
